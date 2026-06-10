@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.rar
+*.zip
+screenshots/
+screenshots 02/
+Description/
+Chat/
+Transcript/
+M*_staging/
